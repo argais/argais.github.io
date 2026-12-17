@@ -1,61 +1,120 @@
-<!DOCTYPE HTML>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fernando Battistella builds platforms engineers like to use.">
+<title>Fernando Battistella · Bearlabs</title>
+<link rel="preload" href="fonts/timeless-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+<svg aria-hidden="true" width="0" height="0" class="sprite" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="mark" viewBox="0 0 36 36"><path d="M5 12a5 5 0 0 1 7-7 15 15 0 0 1 12 0 5 5 0 0 1 7 7c2 3 2 6 2 9 0 7-6 12-15 12S3 28 3 21c0-3 0-6 2-9Z" fill="currentColor"/><path d="M12.4 17h.2m10.8 0h.2M16 23h4l-2 2-2-2Z" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .75A11.25 11.25 0 0 0 8.44 22.67c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.03-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1.01 1.71 2.64 1.22 3.28.93.1-.73.39-1.22.71-1.5-2.5-.28-5.12-1.25-5.12-5.56 0-1.23.44-2.23 1.16-3.02-.11-.28-.5-1.43.11-2.98 0 0 .94-.3 3.1 1.15a10.7 10.7 0 0 1 5.64 0c2.15-1.45 3.09-1.15 3.09-1.15.62 1.55.23 2.7.12 2.98.72.79 1.15 1.79 1.15 3.02 0 4.32-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.09c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 8a1.8 1.8 0 1 0 0-3.6A1.8 1.8 0 0 0 5 8Zm-1.5 2h3v10h-3zm6 0h2.9v1.36a3.8 3.8 0 0 1 3.3-1.63c2.9 0 3.8 1.8 3.8 4.3V20h-3v-5.23c0-1.4-.27-2.42-1.83-2.42-1.65 0-2.17 1.19-2.17 2.42V20h-3z"/></symbol>
+<symbol id="delivery" viewBox="0 0 36 36"><path d="M6 26h24M8 19l7-7 5 5 8-9m-7 0h7v7"/></symbol>
+<symbol id="signal" viewBox="0 0 36 36"><path d="M5 18h6l4-10 5 20 4-10h7"/><rect x="3" y="3" width="30" height="30" rx="8"/></symbol>
+<symbol id="tools" viewBox="0 0 36 36"><rect x="4" y="6" width="28" height="24" rx="5"/><path d="m11 14 4 4-4 4m8 0h6"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top shell">
+<a class="brand" href="#home"><svg aria-hidden="true"><use href="#mark"/></svg>bearlabs</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#what">What I do</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+<section class="hero shell" aria-labelledby="name">
+<div class="intro">
+<p class="eyebrow">Canada <span></span> DevOps</p>
+<h1 id="name">Fernando <span>Battistella</span></h1>
+<p class="lede">I build the platforms other engineers ship on, and I care how they feel to use.</p>
+</div>
+<figure class="avatar"><img src="avatar.png" alt="Fernando’s Memoji in blue jeans and sneakers"></figure>
+</section>
+<section class="about section" id="about" aria-labelledby="about-title">
+<div class="about-inner shell">
+  <div class="bio">
+    <h2 id="about-title">Hi, I’m Fernando.</h2>
+    <p class="bio-lede">About thirty years in tech, from writing software to building the infrastructure it runs on.</p>
+    <p>A platform nobody enjoys using is a platform people work around. That’s why I give internal tools, dashboards, and docs the same attention as the systems underneath.</p>
+  </div>
+  <div class="code">
+<div class="code-label"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5h8l4 4v10H6zM14 5v5h4M9 13h6m-6 3h6"/></svg>fernando.yaml</div>
+<pre id="yaml"><code><span class="key">apiVersion:</span> bearlabs.ca/v1
+<span class="key">kind:</span> Human
+<span class="key">metadata:</span>
+  <span class="key">name:</span> fernando
+  <span class="key">labels:</span>
+    <span class="key">region:</span> canada
+    <span class="key">cares-about:</span> ux
+<span class="key">spec:</span>
+  <span class="key">role:</span> devops-engineer
+  <span class="key">experience:</span> ~30y
+  <span class="key">runtime:</span>
+    - kubernetes
+    - terraform
+    - aws
+  <span class="key">sidecars:</span>
+    - guitar
+    - camera
+    - frying-pan
+  <span class="key">replicas:</span> 1  <span class="comment"># sadly, no autoscaling</span>
+<span class="key">status:</span>
+  <span class="key">coffee:</span> <span class="val">Ready</span></code></pre>
+</div>
 
-<html>
-	<head>
-	<meta name="generator" content="Hugo 0.102.3" />
-		<title>Fernando Battistella</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		
-		<link rel="stylesheet" href="css/main.css" />
-		
-		
-    
-     <link rel="shortcut icon" type="image/x-icon" href="https://www.bearlabs.ca/favicon.ico">
-     <link rel="icon" type="image/x-icon" href="https://www.bearlabs.ca/favicon.ico">
-    
-	</head>
-	<body class="loading">
-		<div id="wrapper">
-			<div id="bg"  class="no-scroll" ></div>
-			<div id="overlay"></div>
-			<div id="main">
-
-				
-					<header id="header">
-						<h1>Fernando Battistella</h1>
-						<p>AWS Solutions Architect &nbsp;&bull;&nbsp; Certified Kubernetes Administrator &nbsp;&bull;&nbsp; Guitar Player, Cook, Dog and Cat Owner</p>
-						<nav>
-							<ul>
-								
-								<li><a href="https://twitter.com/Fer_Battistella" class="icon fa-twitter"><span class="label">Twitter</span></a></li>
-								
-								<li><a href="https://www.linkedin.com/in/battistella/" class="icon fa-linkedin"><span class="label">LinkedIn</span></a></li>
-								
-								<li><a href="https://github.com/argais" class="icon fa-github"><span class="label">Github</span></a></li>
-								
-								<li><a href="https://www.tryfinch.com" class="icon fa-briefcase"><span class="label">DevOps Engineer at Finch</span></a></li>
-								
-								<li><a href="mailto:fernando@bearlabs.ca" class="icon fa-envelope-o"><span class="label">Email</span></a></li>
-								
-							</ul>
-						</nav>
-					</header>
-
-				
-					<footer id="footer">
-						<span class="copyright">&copy; Fernando Battistella. Design: <a href="http://html5up.net">HTML5 UP</a>. Powered by <a href="https://www.gohugo.io/">Hugo.</a></span>
-					</footer>
-
-			</div>
-		</div>
-		
-		<script>
-			window.onload = function() { document.body.className = ''; }
-			window.ontouchmove = function() { return false; }
-			window.onorientationchange = function() { document.body.scrollTop = 0; }
-		</script>
-
-    
-	</body>
+</div>
+</section>
+<section class="what section" id="what" aria-labelledby="what-title"><div class="shell">
+<h2 id="what-title">What I do.</h2>
+<div class="disciplines">
+<article><svg aria-hidden="true"><use href="#delivery"/></svg><h3>Platform &amp; delivery</h3><p>Make changes easy to review, safe to ship, and straightforward to roll back.</p></article>
+<article><svg aria-hidden="true"><use href="#signal"/></svg><h3>Cloud &amp; observability</h3><p>Build reliable infrastructure and give people enough signal to understand what it’s doing.</p></article>
+<article><svg aria-hidden="true"><use href="#tools"/></svg><h3>Developer experience</h3><p>Build tools, docs, and dashboards that make the right thing the easy thing.</p></article>
+</div></div></section>
+<section class="experience section" id="experience" aria-labelledby="exp-title">
+<div class="experience-inner shell"><header><h2 id="exp-title">Experience.</h2></header>
+<ol class="timeline cv-timeline">
+<li class="current"><span class="when"><time datetime="2022-12">Dec 2022</time><span>Present</span></span><div class="role">
+<div class="company">Finch</div><h3>DevOps Engineer</h3>
+<p>I introduced infrastructure as code and brought industry best practices to our AWS infrastructure. I modernized how we build and release software, improved CI/CD pipelines, and built tools for developers. Working with application engineers, I helped cut CI build times by roughly 8×. I also co-led an overhaul of on-call to reduce the load on engineering teams.</p>
+</div></li>
+<li class="past"><span class="when"><time datetime="2020-08">Aug 2020</time><time datetime="2022-12">Dec 2022</time></span><div class="role">
+<div class="company">OpsGuru</div><h3>Principal Architect</h3>
+<p>I turned customer requirements into technical roadmaps and led teams through delivery. I trained engineers on Kubernetes and helped them troubleshoot complex infrastructure problems.</p>
+<ul class="role-path" aria-label="Roles at OpsGuru"><li>Principal Architect <span>Aug 2021 to Dec 2022</span></li><li>Solutions Architect <span>Aug 2020 to Aug 2021</span></li></ul>
+</div></li>
+<li class="past"><span class="when"><time datetime="2017-05">May 2017</time><time datetime="2020-08">Aug 2020</time></span><div class="role">
+<div class="company">Onica / TriNimbus</div><h3>Senior Solutions Architect</h3>
+<p>I led and mentored cloud engineers, built a container platform for a stock-media company, and created training and documentation so teams could ramp up on containerization and Kubernetes.</p>
+<ul class="role-path" aria-label="Roles at Onica and TriNimbus"><li>Senior Solutions Architect <span>Feb 2020 to Aug 2020</span></li><li>Lead Solutions Architect <span>Jun 2019 to Feb 2020</span></li><li>Solutions Architect, Containers <span>Nov 2018 to Jun 2019</span></li><li>Cloud Solutions Architect <span>May 2017 to Nov 2018</span></li></ul>
+</div></li>
+<li class="past"><span class="when"><time datetime="2016-10">Oct 2016</time><time datetime="2017-04">Apr 2017</time></span><div class="role">
+<div class="company">Independent</div><h3>AWS Solutions Architect</h3>
+<p>I planned cloud migrations and helped clients improve monitoring, security, and operating costs.</p>
+</div></li>
+<li class="past"><span class="when"><time datetime="2015-04">Apr 2015</time><time datetime="2016-09">Sep 2016</time></span><div class="role">
+<div class="company">Cloudster Brasil</div><h3>Cloud Operations Manager</h3>
+<p>I ran cloud operations, automated routine administration, and built dashboards for customers. I also delivered migrations and wrote runbooks so teams could operate what we built.</p>
+</div></li>
+</ol>
+<nav class="experience-links" aria-label="More about my experience">
+<a href="https://www.linkedin.com/in/battistella/">LinkedIn</a>
+</nav></div>
+</section>
+<section class="notes shell" id="off-the-clock" aria-labelledby="notes-title"><h2 id="notes-title">Off the clock.</h2><p>When I’m not working, you’ll find me playing guitar, photographing Canada’s landscapes, or cooking.</p></section>
+</main>
+<footer class="footer" id="contact">
+<div class="footer-main"><div class="shell">
+<h2>Platform problems? <span>My inbox is open.</span></h2>
+<nav aria-label="Contact links" class="contact-links">
+<a href="mailto:fernando@bearlabs.ca"><svg aria-hidden="true"><use href="#mail"/></svg><span>fernando@bearlabs.ca</span></a>
+<a href="https://www.linkedin.com/in/battistella/"><svg aria-hidden="true"><use href="#linkedin"/></svg><span>LinkedIn</span></a>
+<a href="https://github.com/argais"><svg aria-hidden="true"><use href="#git"/></svg><span>GitHub</span></a>
+</nav>
+</div></div>
+<div class="footer-colophon"><div class="shell"><span>© 2026 Fernando Battistella</span><span>Made in Canada</span></div></div>
+</footer>
+</body>
 </html>
